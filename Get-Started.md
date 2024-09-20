@@ -10,7 +10,7 @@ builder.Services.AddShark();
 
 for aot users please specify assemblies by youself and avoid code trim
 ```csharp
-build.Services.AddShark(typeof(Program).Assembly);
+build.Services.AddShark([typeof(Program).Assembly]);
 ```
 
 add use extension
