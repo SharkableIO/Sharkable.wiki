@@ -1,1 +1,1 @@
-Sharkable Community AllRights Reserved
+Sharkable Community All Rights Reserved
